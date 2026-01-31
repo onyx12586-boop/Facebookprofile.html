@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Content Creator | Personal Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            /* Lite glow black color using a radial gradient */
+            background: radial-gradient(circle at center, #2d3748 0%, #000000 90%);
+            min-height: 100vh;
+            color: white;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* Animation for the profile glow */
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 15px 5px rgba(59, 130, 246, 0.3); }
+            50% { box-shadow: 0 0 25px 10px rgba(59, 130, 246, 0.5); }
+        }
+
+        .profile-container {
+            animation: pulse-glow 3s infinite;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center p-4">
+
+    <div class="glass-panel w-full max-w-lg p-8 rounded-2xl text-center shadow-2xl space-y-8 transform transition-all duration-500 hover:scale-[1.01]">
+        
+        <div class="relative inline-block group">
+            <div class="absolute -inset-0.5 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+            <div class="relative profile-container rounded-full p-1 bg-black">
+                <img src="facebookimage.png" 
+                     alt="AI Content Creator Profile" 
+                     class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-4 border-gray-900 mx-auto">
+            </div>
+        </div>
+
+        <div class="space-y-4">
+            <h1 class="text-2xl md:text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-400">
+                Hi, I'm an AI Content Creator
+            </h1>
+            <p class="text-gray-300 text-lg leading-relaxed">
+                I love to create entertainment and cool videos to entertain people.
+            </p>
+        </div>
+
+        <div class="h-px bg-gradient-to-r from-transparent via-gray-700 to-transparent w-3/4 mx-auto"></div>
+
+        <div class="space-y-6">
+            <p class="text-gray-400 text-sm md:text-base">
+                To know more about me click on the link below:
+            </p>
+            
+            <a href="https://www.facebook.com/share/1AKeREydzQ/" 
+               target="_blank" 
+               class="inline-flex items-center gap-3 bg-[#1877F2] hover:bg-[#166fe5] text-white font-semibold py-4 px-8 rounded-full transition-all duration-300 shadow-[0_0_20px_rgba(24,119,242,0.3)] hover:shadow-[0_0_30px_rgba(24,119,242,0.6)] hover:-translate-y-1 group">
+                <i class="fab fa-facebook fa-xl group-hover:scale-110 transition-transform"></i>
+                <span>Follow me on Facebook</span>
+            </a>
+            
+            <p class="text-xs text-gray-600 mt-4">
+                Website Design & AI Content
+            </p>
+        </div>
+
+    </div>
+
+    <div class="fixed top-0 left-0 w-full h-full -z-10 overflow-hidden pointer-events-none">
+        <div class="absolute top-10 left-10 w-72 h-72 bg-blue-900/20 rounded-full blur-[100px]"></div>
+        <div class="absolute bottom-10 right-10 w-72 h-72 bg-purple-900/20 rounded-full blur-[100px]"></div>
+    </div>
+
+</body>
+</html>
